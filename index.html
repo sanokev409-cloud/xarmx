@@ -18,7 +18,7 @@
         --night-deep: #0c141b;
         --cream: #f2efe9;
         --muted: #a8b1b5;
-        --copper: #db9b70;
+        --yellow: #f5c518;
         --line: rgba(235, 239, 233, .14);
         --body: "DM Sans", sans-serif;
         --display: "Manrope", sans-serif;
@@ -42,7 +42,7 @@
         display: inline-flex;
         align-items: center;
         gap: 10px;
-        color: var(--copper);
+        color: var(--yellow);
         font-size: 11px;
         font-weight: 700;
         letter-spacing: .19em;
@@ -53,7 +53,7 @@
 
       .notice { border-bottom: 1px solid var(--line); background: var(--night-deep); color: #b7c0c2; font-size: 11px; letter-spacing: .07em; }
       .notice .container { min-height: 36px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-      .notice a:hover, .nav-links a:hover { color: var(--copper); }
+      .notice a:hover, .nav-links a:hover { color: var(--yellow); }
 
       header { position: relative; z-index: 3; border-bottom: 1px solid var(--line); background: rgba(17, 27, 36, .95); backdrop-filter: blur(12px); }
       .navigation { display: flex; min-height: 82px; align-items: center; justify-content: space-between; gap: 24px; }
@@ -69,17 +69,17 @@
         justify-content: center;
         gap: 10px;
         padding: 0 20px;
-        border: 1px solid var(--copper);
-        background: var(--copper);
+        border: 1px solid var(--yellow);
+        background: var(--yellow);
         color: var(--night-deep);
         font-size: 12px;
         font-weight: 700;
         letter-spacing: .04em;
         transition: .2s ease;
       }
-      .button:hover { background: transparent; color: var(--copper); }
+      .button:hover { background: transparent; color: var(--yellow); }
       .button-quiet { border-color: rgba(242, 239, 233, .35); background: transparent; color: var(--cream); }
-      .button-quiet:hover { border-color: var(--copper); color: var(--copper); }
+      .button-quiet:hover { border-color: var(--yellow); color: var(--yellow); }
 
       .hero {
         position: relative;
@@ -100,15 +100,15 @@
       }
       .hero-copy { position: relative; z-index: 1; width: min(670px, 100%); padding-block: 100px; }
       .hero h1 { margin: 21px 0 19px; font-size: clamp(48px, 7.4vw, 86px); font-weight: 600; line-height: 1; letter-spacing: -.065em; }
-      .hero h1 span { color: var(--copper); }
+      .hero h1 span { color: var(--yellow); }
       .hero-text { max-width: 520px; margin-bottom: 28px; color: #c2cbcc; font-size: 17px; }
       .actions { display: flex; flex-wrap: wrap; gap: 12px; }
       .hero-footnote { margin-top: 34px; color: #cad0cf; font-size: 11px; letter-spacing: .08em; }
-      .hero-footnote span { color: var(--copper); }
+      .hero-footnote span { color: var(--yellow); }
 
       .areas { border-block: 1px solid var(--line); background: var(--night-soft); }
       .areas-inner { display: grid; grid-template-columns: 1fr 2fr; align-items: center; gap: 28px; min-height: 96px; padding-block: 18px; }
-      .areas-label { color: var(--copper); font-size: 10px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+      .areas-label { color: var(--yellow); font-size: 10px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
       .area-list { display: flex; flex-wrap: wrap; gap: 10px; }
       .area-list span { padding: 7px 12px; border: 1px solid var(--line); color: #e0e4e0; font-size: 12px; }
 
@@ -119,9 +119,9 @@
       .services { background: var(--night-deep); }
       .service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; }
       .service-card { min-height: 260px; padding: 25px; border: 1px solid var(--line); background: var(--night); transition: transform .2s, border-color .2s; }
-      .service-card:hover { transform: translateY(-4px); border-color: rgba(219, 155, 112, .65); }
-      .service-index { color: var(--copper); font: 700 11px var(--display); letter-spacing: .12em; }
-      .service-symbol { display: grid; width: 42px; height: 42px; place-items: center; margin: 25px 0 24px; border: 1px solid rgba(219, 155, 112, .45); color: var(--copper); font: 600 19px var(--display); }
+      .service-card:hover { transform: translateY(-4px); border-color: rgba(245, 197, 24, .65); }
+      .service-index { color: var(--yellow); font: 700 11px var(--display); letter-spacing: .12em; }
+      .service-symbol { display: grid; width: 42px; height: 42px; place-items: center; margin: 25px 0 24px; border: 1px solid rgba(245, 197, 24, .45); color: var(--yellow); font: 600 19px var(--display); }
       .service-card h3 { margin-bottom: 9px; font-size: 17px; }
       .service-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
 
@@ -133,7 +133,7 @@
       .approach-text p { color: var(--muted); }
       .principles { display: grid; gap: 14px; margin: 24px 0 29px; padding: 0; list-style: none; }
       .principles li { display: flex; gap: 12px; align-items: baseline; color: #dfe4e0; font-size: 13px; }
-      .principles li::before { color: var(--copper); content: "—"; }
+      .principles li::before { color: var(--yellow); content: "—"; }
 
       .gallery { padding-top: 78px; background: var(--night-soft); }
       .photo-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; grid-template-rows: 220px 190px; gap: 12px; }
@@ -146,8 +146,8 @@
 
       .steps { background: var(--night); }
       .step-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 39px; }
-      .step-card { padding-top: 18px; border-top: 1px solid rgba(219, 155, 112, .5); }
-      .step-card span { color: var(--copper); font-size: 10px; font-weight: 700; letter-spacing: .14em; }
+      .step-card { padding-top: 18px; border-top: 1px solid rgba(245, 197, 24, .5); }
+      .step-card span { color: var(--yellow); font-size: 10px; font-weight: 700; letter-spacing: .14em; }
       .step-card h3 { margin: 13px 0 7px; font-size: 16px; }
       .step-card p { max-width: 220px; margin: 0; color: var(--muted); font-size: 12px; }
 
@@ -155,11 +155,11 @@
       .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; }
       .contact-grid h2 { margin-top: 15px; }
       .contact-grid p { max-width: 430px; color: var(--muted); }
-      .contact-number { display: inline-block; margin: 9px 0 22px; color: var(--copper); font: 600 clamp(25px, 3vw, 34px) var(--display); letter-spacing: -.035em; }
+      .contact-number { display: inline-block; margin: 9px 0 22px; color: var(--yellow); font: 600 clamp(25px, 3vw, 34px) var(--display); letter-spacing: -.035em; }
       .contact-number:hover { color: var(--cream); }
       .contact-info { padding-top: 8px; }
       .info-row { display: grid; grid-template-columns: 130px 1fr; gap: 18px; padding: 17px 0; border-bottom: 1px solid var(--line); }
-      .info-row strong { color: var(--copper); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+      .info-row strong { color: var(--yellow); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
       .info-row span { color: #e1e6e2; font-size: 13px; }
       .legal-note { margin-top: 24px; color: #9da8aa; font-size: 11px; }
 
@@ -167,7 +167,7 @@
       .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
       .footer-brand { color: var(--cream); font-weight: 700; letter-spacing: .13em; }
       .footer-nav { display: flex; gap: 18px; }
-      .footer-nav a:hover { color: var(--copper); }
+      .footer-nav a:hover { color: var(--yellow); }
       .mobile-call { display: none; }
 
       @media (max-width: 850px) {
@@ -235,7 +235,7 @@
       <nav class="navigation container" aria-label="Main navigation">
         <a class="brand" href="#home" aria-label="XARMX Investigations home">
           <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="XARMX magnifying-glass mark">
-            <path d="M22 5a16 16 0 1 0 0 32 16 16 0 0 0 0-32Z" fill="none" stroke="#db9b70" stroke-width="2.5"/>
+            <path d="M22 5a16 16 0 1 0 0 32 16 16 0 0 0 0-32Z" fill="none" stroke="#f5c518" stroke-width="2.5"/>
             <path d="m34 34 9 9M15 17l14 14m0-14L15 31" fill="none" stroke="#f2efe9" stroke-linecap="round" stroke-width="2.5"/>
           </svg>
           <span>
