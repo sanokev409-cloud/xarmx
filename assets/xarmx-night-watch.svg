@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">City watch at night</title>
+  <desc id="desc">Original illustrated city scene with an observation window in XARMX navy and golden yellow.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#263b4a"/><stop offset="1" stop-color="#111b24"/></linearGradient>
+    <linearGradient id="pane" x2="1" y2="1"><stop stop-color="#39525b"/><stop offset="1" stop-color="#131e26"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#f5c518" stop-opacity=".42"/><stop offset="1" stop-color="#f5c518" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v900H0z"/>
+  <circle cx="1130" cy="270" r="320" fill="url(#glow)"/>
+  <circle cx="1130" cy="270" r="54" fill="#f5c518"/>
+  <path fill="#263741" d="m0 540 160-82 152 77 165-160 144 153 151-93 139 108 166-183 151 148 132-80 240 120v272H0z"/>
+  <path fill="#16242c" d="m0 670 162-94 153 85 168-201 132 127 158-111 153 144 160-209 146 119 141-106 257 139v237H0z"/>
+  <g fill="#f5c518" opacity=".75">
+    <path d="M181 620h13v30h-13zm38-14h13v30h-13zm-38 62h13v30h-13zm265-142h13v30h-13zm39 15h13v30h-13zm-39 49h13v30h-13zm262 4h13v30h-13zm37-20h13v30h-13zm-37 60h13v30h-13zm299-73h13v30h-13zm37 18h13v30h-13zm-37 50h13v30h-13zm250-38h13v30h-13z"/>
+  </g>
+  <path fill="#0c141b" d="M0 788h1600v112H0z"/>
+  <path d="M0 823h1600M0 862h1600" stroke="#f5c518" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M1000 900V658l109-104 109 104v242" fill="url(#pane)" stroke="#f5c518" stroke-opacity=".45" stroke-width="4"/>
+  <path d="M1109 554v346m-109-173h218" stroke="#f5c518" stroke-opacity=".3" stroke-width="3"/>
+  <circle cx="1109" cy="680" r="84" fill="none" stroke="#f5c518" stroke-opacity=".36" stroke-width="3"/>
+  <circle cx="1109" cy="680" r="51" fill="none" stroke="#f3efe0" stroke-opacity=".18" stroke-width="2"/>
+</svg>

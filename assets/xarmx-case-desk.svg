@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Investigation notes and evidence file</title>
+  <desc id="desc">Original top-down detective desk illustration in navy and yellow.</desc>
+  <defs>
+    <linearGradient id="desk" x2="1" y2="1"><stop stop-color="#30434a"/><stop offset="1" stop-color="#111b24"/></linearGradient>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#eee9d9"/><stop offset="1" stop-color="#c5c6b7"/></linearGradient>
+    <radialGradient id="lamp"><stop stop-color="#f5c518" stop-opacity=".25"/><stop offset="1" stop-color="#f5c518" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#desk)" d="M0 0h1600v900H0z"/>
+  <circle cx="1160" cy="320" r="400" fill="url(#lamp)"/>
+  <path d="M175 130h680v620H175z" fill="#f5c518" transform="rotate(-5 515 440)"/>
+  <path d="M203 103h650v625H203z" fill="url(#paper)"/>
+  <path d="M245 150h312v22H245zm0 48h538v8H245zm0 30h472v8H245zm0 78h420v9H245zm0 31h520v8H245zm0 30h446v8H245z" fill="#687c7e" opacity=".65"/>
+  <path d="M245 446h224v153H245z" fill="#aeb8a9"/>
+  <path d="m264 572 63-77 42 38 43-59 46 98z" fill="#506c63"/>
+  <path d="M245 631h510v8H245zm0 28h450v8H245z" fill="#687c7e" opacity=".65"/>
+  <path d="m815 155 450 120-103 392-450-120z" fill="#e9e5d7"/>
+  <path d="m850 196 326 87-8 27-326-87zm-17 68 364 97-8 27-364-97zm-20 73 251 67-8 27-251-67zm-22 87 275 73-8 27-275-73z" fill="#738789" opacity=".7"/>
+  <path d="m1082 520 230-317 45 33-230 317z" fill="#f5c518"/>
+  <path d="m1122 550 230-317 28 21-230 317z" fill="#7b682e"/>
+  <circle cx="1184" cy="308" r="134" fill="#17242e" fill-opacity=".06" stroke="#f5c518" stroke-width="19"/>
+  <circle cx="1184" cy="308" r="115" fill="none" stroke="#526d70" stroke-width="5"/>
+  <circle cx="1184" cy="308" r="82" fill="none" stroke="#526d70" stroke-opacity=".3" stroke-width="2"/>
+  <path d="m1289 409 160 135-34 41-160-135z" fill="#f5c518"/>
+  <circle cx="1289" cy="409" r="10" fill="#fff1a0"/>
+</svg>

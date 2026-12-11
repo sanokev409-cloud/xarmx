@@ -4,7 +4,7 @@ Original, responsive landing page for XARMX Investigations.
 
 ## Preview
 
-Open `index.html` in a browser. The page uses remote Unsplash photography and Google Fonts.
+Open `index.html` in a browser. Original, locally stored SVG illustrations are used throughout; Google Fonts are loaded remotely.
 
 ## Contact
 
